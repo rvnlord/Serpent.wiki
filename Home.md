@@ -10,3 +10,5 @@
 - Random Password and Key Generator
 - Drag and Drop for Files
 - Progress Bar (Encrypting leaves the window responsive)
+
+![](http://ultraimg.com/images/2016/10/04/xQJu.png)
